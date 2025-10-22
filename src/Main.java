@@ -17,7 +17,12 @@ public class Main {
         System.out.printf("Hello and welcome!");
         for (int i = 1; i <= 5; i++) {}
     }
+
     public static void funcionDos(){
         System.out.printf("Hello and welcome!");
     }
+
+public static void funcionTres(){
+        System.out.printf("Función3!");
+}
 }
